@@ -7,8 +7,9 @@ Strategy- és Singleton pattern használata
 A `Program.cs` fájlban benne vannak a gyári tesztek is, amik ellenőrzik a működést.
 
 ## Futtatás
-```bash
+
 dotnet build
 dotnet run
+
 
 *Megjegyzés: A Program.cs-ben lévő tesztfájlt nem én készítettem, a kód többi részét ez és egy UML osztálydiagram alapján készítettem.
